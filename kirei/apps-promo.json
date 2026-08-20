@@ -1,0 +1,20 @@
+[
+  {
+    "id": "camera-shelf",
+    "name": "Camera Shelf",
+    "urlString": "https://apps.apple.com/us/app/camera-shelf-gear-tracker/id6755641228",
+    "iconUrl": "https://pandesalbytes.ca/app-services/assets/camera-shelf-icon.png"
+  },
+  {
+    "id": "pagkain",
+    "name": "Recipe Mini",
+    "urlString": "https://apps.apple.com/us/app/recipe-mini-manager-planner/id6756092667",
+    "iconUrl": "https://pandesalbytes.ca/app-services/assets/pagkain-icon.png"
+  },
+  {
+    "id": "yen",
+    "name": "Spent Today",
+    "urlString": "https://apps.apple.com/us/app/spent-today-expense-tracker/id6754225263",
+    "iconUrl": "https://pandesalbytes.ca/app-services/assets/yen-icon.png"
+  }
+]
