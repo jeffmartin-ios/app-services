@@ -3,7 +3,7 @@
     "percentage": 50,
     "expiry-date": "2026-09-01T23:59:59Z",
     "translations": {
-        "en": "Premium is on sale for 50% off for a limited time!",
-        "ja": "プレミアムが期間限定で50%オフ"
+        "en": "Pro is on sale for 50% off for a limited time!",
+        "ja": "Pro版が期間限定で50%オフ"
     }
 }
