@@ -1,9 +1,9 @@
 {
   "promo": true,
-  "percentage": 15,
-  "expiry-date": "2026-04-24",
+  "percentage": 30,
+  "expiry-date": "2026-08-31",
   "translations": {
-    "en": "Unlock all features forever for 15% off with our spring sale!",
-    "ja": "春のセールで全機能を永久に15%オフ！"
+    "en": "Unlock all features forever for 30% off with our summer sale!",
+    "ja": "夏の大セールで全機能を永久に30%オフ！"
   }
 }
