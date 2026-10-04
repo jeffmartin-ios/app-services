@@ -1,1 +1,9 @@
-
+{
+    "promo": true,
+    "percentage": 23,
+    "expiry-date": "2026-10-31",
+    "translations": {
+        "en": "Unlock all features forever for 23% off with our October Sale!",
+        "ja": "秋セールで全機能を永久に23%オフ！"
+    }
+}
