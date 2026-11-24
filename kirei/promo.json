@@ -1,9 +1,16 @@
 {
     "promo": true,
     "percentage": 23,
-    "expiry-date": "2026-10-31",
+    "expiry-date": "2026-11-30",
     "translations": {
-        "en": "Unlock all features forever for 23% off with our Autumn Sale!",
-        "ja": "秋セールで全機能を永久に23%オフ！"
+        "en": "Black Friday Sale: Unlock ArchiveShelf Pro forever for 23% off — one-time purchase!",
+        "ja": "ブラックフライデーセール：ArchiveShelf Proを永久23%オフでアンロック（買い切り）！",
+        "zh": "黑色星期五特惠：一次買斷享 77 折，永久解鎖 ArchiveShelf Pro！",
+        "ko": "블랙 프라이데이 세일: ArchiveShelf Pro 평생 소장을 23% 할인된 가격으로!",
+        "de": "Black-Friday-Sale: ArchiveShelf Pro dauerhaft 23 % günstiger – einmaliger Kauf!",
+        "es": "Oferta de Black Friday: Desbloquea ArchiveShelf Pro para siempre con 23 % de descuento.",
+        "fr": "Offre Black Friday : Débloquez ArchiveShelf Pro à vie à -23 % (achat unique) !",
+        "it": "Offerta Black Friday: Sblocca ArchiveShelf Pro per sempre con il 23% di sconto!",
+        "nl": "Black Friday-actie: Ontgrendel ArchiveShelf Pro levenslang met 23% korting!"
     }
 }
