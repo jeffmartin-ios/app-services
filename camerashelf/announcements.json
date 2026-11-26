@@ -1,0 +1,38 @@
+[
+  {
+    "id": "icloud-sync-transition-2026-11",
+    "isActive": true,
+    "type": "info",
+    "url": "https://pandesalbytes.ca/updates/post.html?slug=camera-shelf-local-first-and-future-of-sync",
+    "translations": {
+      "en": {
+        "title": "Faster Local-First Storage & Optical Studio Update",
+        "message": "CameraShelf now features our refreshed Optical Studio design, faster on-device storage, and lossless v2 automatic backups while we build a brand-new cross-device sync experience. Tap to read how your data stays 100% protected."
+      },
+      "de": {
+        "title": "Schnellerer Local-First-Speicher & Optical-Studio-Update",
+        "message": "CameraShelf bietet jetzt das neue Optical-Studio-Design, schnelleren Gerätespeicher und automatische v2-Voll-Backups, während wir eine brandneue Synchronisierung entwickeln. Tippe hier für alle Details zum Datenschutz."
+      },
+      "es": {
+        "title": "Almacenamiento local más rápido y diseño Optical Studio",
+        "message": "CameraShelf estrena diseño Optical Studio, motor local más rápido y copias automáticas v2 sin pérdida mientras creamos una nueva sincronización entre dispositivos. Toca para ver cómo tus datos siguen protegidos."
+      },
+      "fr": {
+        "title": "Stockage local plus rapide et design Optical Studio",
+        "message": "CameraShelf adopte le nouveau design Optical Studio, un stockage local plus rapide et des sauvegardes automatiques v2 complètes pendant que nous préparons une toute nouvelle synchronisation. Touchez pour tout lire."
+      },
+      "ja": {
+        "title": "高速ローカル保存＆Optical Studio刷新のお知らせ",
+        "message": "新しいOptical Studioデザイン、高速な端末内ストレージ、v2自動バックアップへ進化しました。次世代のデバイス間同期も開発中です。タップしてデータ保護の詳細をご確認ください。"
+      },
+      "ko": {
+        "title": "더 빠른 로컬 저장소 및 Optical Studio 업데이트",
+        "message": "새로운 Optical Studio 디자인과 더 빠른 기기 내 저장소, 무손실 v2 자동 백업이 적용되었으며 차세대 기기 간 동기화를 개발 중입니다. 탭하여 데이터 보호 안내를 확인하세요."
+      },
+      "zh": {
+        "title": "更快的本地优先存储与 Optical Studio 视觉焕新",
+        "message": "CameraShelf 带来全新 Optical Studio 设计、更快的设备本地存储与无损 v2 自动备份，并正在打造全新的跨设备同步体验。点击了解您的数据如何保持 100% 安全。"
+      }
+    }
+  }
+]

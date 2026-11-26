@@ -1,14 +1,8 @@
 {
-    "promo": true,
-    "percentage": 23,
-    "expiry-date": "2026-11-30",
+    "promo": false,
+    "percentage": 0,
+    "expiry-date": "2026-01-01",
     "translations": {
-        "en": "Black Friday Sale: Unlock Lifetime Pro forever for 23% off — one-time payment, no subscription!",
-        "de": "Black Friday Sale: Lifetime Pro dauerhaft mit 23 % Rabatt freischalten — Einmalzahlung, kein Abo!",
-        "es": "Oferta de Black Friday: Desbloquea Pro de por vida con 23 % de descuento — ¡pago único, sin suscripción!",
-        "fr": "Offre Black Friday : Débloquez Pro à vie avec 23 % de réduction — paiement unique, sans abonnement !",
-        "ja": "ブラックフライデーセール：買い切りProを23%オフで永久アンロック！サブスクなし。",
-        "ko": "블랙 프라이데이 세일: 평생 Pro를 23% 할인된 가격에 잠금 해제하세요 — 1회 결제, 구독 없음!",
-        "zh": "黑色星期五優惠：23% 折扣永久解鎖終身 Pro — 一次買斷，無需訂閱！"
+        "en": ""
     }
 }
