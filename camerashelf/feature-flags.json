@@ -1,5 +1,5 @@
 {
-  "cloudAccountsEnabled": false,
+  "cloudAccountsEnabled": true,
   "cloudOnboardingEnabled": false,
   "apiBaseUrl": "https://camerashelf.app"
 }

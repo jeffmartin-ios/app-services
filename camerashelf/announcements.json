@@ -1,5 +1,41 @@
 [
   {
+    "id": "founding-member-launch-2026-12",
+    "isActive": false,
+    "type": "success",
+    "url": "https://camerashelf.app/pricing?promo=FOUNDER",
+    "translations": {
+      "en": {
+        "title": "Founding Member Offer — 30% Off Year 1",
+        "message": "CameraShelf Cloud + Web Studio is here! Use code FOUNDER (first 50 studios) for 30% off your first year, stacked with a 14-day free trial."
+      },
+      "de": {
+        "title": "Founding-Member-Angebot — 30% Rabatt im 1. Jahr",
+        "message": "CameraShelf Cloud & Web Studio sind da! Nutze Code FOUNDER (erste 50 Studios) für 30% Rabatt im ersten Jahr inkl. 14 Tage gratis testen."
+      },
+      "es": {
+        "title": "Oferta Miembro Fundador — 30% DTO. el 1.er año",
+        "message": "¡Llega CameraShelf Cloud + Web Studio! Usa el código FOUNDER (primeros 50 estudios) para un 30% de descuento el primer año + 14 días gratis."
+      },
+      "fr": {
+        "title": "Offre Membre Fondateur — -30% la 1re année",
+        "message": "CameraShelf Cloud + Web Studio est disponible ! Utilisez le code FOUNDER (50 premiers studios) pour -30% la 1re année + 14 jours d'essai gratuit."
+      },
+      "ja": {
+        "title": "ローンチ記念：初年度30%オフ（先着50スタジオ）",
+        "message": "CameraShelf Cloud＆Webスタジオが登場！コード「FOUNDER」で初年度30%オフ（14日間無料トライアル付き）をご利用いただけます。"
+      },
+      "ko": {
+        "title": "창립 멤버 특가 — 첫해 30% 할인 (선착순 50곳)",
+        "message": "CameraShelf Cloud + 웹 스튜디오 출시! 코드 FOUNDER 입력 시 14일 무료 체험과 함께 첫해 30% 할인이 적용됩니다."
+      },
+      "zh": {
+        "title": "创始会员特惠 — 首年 7 折（限前 50 名）",
+        "message": "CameraShelf Cloud 与网页端 Studio 正式上线！使用优惠码 FOUNDER 即可享首年 30% 折扣，并叠加 14 天免费试用。"
+      }
+    }
+  },
+  {
     "id": "icloud-sync-transition-2026-11",
     "isActive": true,
     "type": "info",
