@@ -1,5 +1,41 @@
 [
   {
+    "id": "camerashelf-web-launch-2026-12",
+    "isActive": true,
+    "type": "info",
+    "url": "https://camerashelf.app/?utm_source=ios_announcement",
+    "translations": {
+      "en": {
+        "title": "CameraShelf Web is now live",
+        "message": "Manage your gear in a fast spreadsheet on your laptop, sync across iPhone & iPad, and send client quotes & signed releases. Try it free for 14 days."
+      },
+      "de": {
+        "title": "CameraShelf Web ist jetzt live",
+        "message": "Verwalte deine Ausrüstung als Tabelle am Laptop, synchronisiere zwischen iPhone & iPad und erstelle Angebote & Freigaben. 14 Tage kostenlos testen."
+      },
+      "es": {
+        "title": "CameraShelf Web ya está disponible",
+        "message": "Gestiona tu equipo en una hoja de cálculo desde tu portátil, sincroniza entre iPhone y iPad y envía presupuestos y contratos. Pruébalo gratis 14 días."
+      },
+      "fr": {
+        "title": "CameraShelf Web est en ligne",
+        "message": "Gérez votre matériel en tableur sur ordinateur, synchronisez iPhone et iPad, et envoyez devis et autorisations signées. Essai gratuit de 14 jours."
+      },
+      "ja": {
+        "title": "CameraShelf Web が公開されました",
+        "message": "PCブラウザでの高速シート編集、iPhone・iPad間のクラウド同期、見積書・電子同意書の作成に対応。14日間無料でお試しいただけます。"
+      },
+      "ko": {
+        "title": "CameraShelf Web이 출시되었습니다",
+        "message": "노트북에서 스프레드시트로 장비를 빠르게 편집하고 iPhone과 iPad를 동기화하며 견적서와 전자 서명을 보내보세요. 14일 무료 체험이 가능합니다."
+      },
+      "zh": {
+        "title": "CameraShelf Web 现已上线",
+        "message": "在电脑上用表格快速管理器材、在 iPhone 与 iPad 间实时同步，并发送客户报价单与电子签署协议。欢迎免费试用 14 天。"
+      }
+    }
+  },
+  {
     "id": "founding-member-launch-2026-12",
     "isActive": false,
     "type": "success",
@@ -37,7 +73,7 @@
   },
   {
     "id": "icloud-sync-transition-2026-11",
-    "isActive": true,
+    "isActive": false,
     "type": "info",
     "url": "https://pandesalbytes.ca/updates/post.html?slug=camera-shelf-local-first-and-future-of-sync",
     "translations": {
